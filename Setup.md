@@ -25,3 +25,4 @@
 `. venv/bin/activate`
 6. Run `pip install flask`
 - The venv comes bundled with pip. The command above installs flask ONLY to the venv, not your system. You must activate the venv using step 5 before deploying your Flask projects
+7. Read the top of UI_Integrations/UI.py for instructions on how to deploy the existing project
