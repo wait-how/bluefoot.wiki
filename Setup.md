@@ -17,7 +17,7 @@
 ## Flask + Venv Setup (Your Own Linux Machine)
 1. Pull bluefoot repo
 2. Never commit directly to the main branch. If you don't have a branch to work on, create one with
-`git checkout -b your-branch-name-here`
+`git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating"
 3. If you want to work on an existing branch, use `git checkout branch-name-here`
 4. Navigate to main bluefoot directory. Run `python3 -m venv venv`
 - Note that the last argument can be changed to name your virtual environment (venv) something else
