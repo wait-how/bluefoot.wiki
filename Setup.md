@@ -27,4 +27,8 @@
 6. Run `pip install flask`
 - The venv comes bundled with pip. The command above installs flask ONLY to the venv, not your system. You must activate the venv using step 5 before deploying your Flask projects
 7. Install turbo-flask: `pip install turbo-flask`
-8. Read the top of UI_Integrations/UI.py for instructions on how to deploy the existing project
+8. Navigate to bluefoot/src/UI_Integrations
+9. Run `export FLASK_APP=UI.py`
+10. If you want to be in debug mode, run `export FLASK_DEBUG=1`
+- IMPORTANT: DO NOT SET DEBUG MODE IF DEPLOYING PUBLICLY!! Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
+11. Run `flask run` to deploy the app locally. Navigate to localhost:5000 in a browser to view.
