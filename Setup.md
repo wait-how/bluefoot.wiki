@@ -21,6 +21,7 @@
 3. If you want to work on an existing branch, use `git checkout branch-name-here`
 4. Navigate to main bluefoot directory. Run `python3 -m venv venv`
 - Note that the last argument can be changed to name your virtual environment (venv) something else
+- At this point, your main directory should include /src and /venv (or whatever you named the venv)
 5. This creates the necessary files for your Flask project's venv. Tell your terminal to use the venv with
 `. venv/bin/activate`
 6. Run `pip install flask`
