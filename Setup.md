@@ -16,19 +16,23 @@
 
 ## Flask + Venv Setup (Your Own Linux Machine)
 1. Pull bluefoot repo
-2. Never commit directly to the main branch. If you don't have a branch to work on, create one with
-`git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating"
-3. If you want to work on an existing branch, use `git checkout branch-name-here`
-4. Navigate to main bluefoot directory. Run `python3 -m venv venv`
+2. Navigate to main bluefoot directory. Run `python3 -m venv venv`
 - Note that the last argument can be changed to name your virtual environment (venv) something else
 - At this point, your main directory should include src/ and venv/ (or whatever you named the venv)
-5. This creates the necessary files for your Flask project's venv. Tell your terminal to use the venv with
+3. This creates the necessary files for your Flask project's venv. Tell your terminal to use the venv with
 `. venv/bin/activate`
-6. Run `pip install flask`
+4. Run `pip install flask`
 - The venv comes bundled with pip. The command above installs flask ONLY to the venv, not your system. You must activate the venv using step 5 before deploying your Flask projects
-7. Install turbo-flask: `pip install turbo-flask`
-8. Navigate to bluefoot/src/UI_Integrations
-9. Run `export FLASK_APP=UI.py`
-10. If you want to be in debug mode, run `export FLASK_DEBUG=1`
+5. Install turbo-flask: `pip install turbo-flask`
+6. Navigate to bluefoot/src/UI_Integrations
+7. Run `export FLASK_APP=UI.py`
+8. If you want to be in debug mode, run `export FLASK_DEBUG=1`
 - IMPORTANT: DO NOT SET DEBUG MODE IF DEPLOYING PUBLICLY!! Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
-11. Run `flask run` to deploy the app locally. Navigate to localhost:5000 in a browser to view.
+9. Run `flask run` to deploy the app locally. Navigate to localhost:5000 in a browser to view.
+10. Read Git Collab instructions below:
+
+## Git Collab instructions
+1. Never commit directly to the main branch. If you don't have a branch to work on, create one with
+`git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating"
+2. If you want to work on an existing branch, use `git checkout branch-name-here`
+3. Check (to be continued)
