@@ -1,4 +1,5 @@
 Welcome to the bluefoot wiki!
+
 Check out the side bar for all Wiki pages.
 
 Quick Links:  
