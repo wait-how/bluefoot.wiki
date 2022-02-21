@@ -29,4 +29,4 @@
 8. If you want to be in debug mode, run `export FLASK_DEBUG=1`
 - IMPORTANT: DO NOT SET DEBUG MODE IF DEPLOYING PUBLICLY!! Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
 9. Run `flask run` to deploy the app locally. Navigate to 127.0.0.1:5000 in a browser to view. Don't use localhost:5000 (see issue #10).
-10. BEFORE MODIFYING CODE: Read Git Collab instructions in the wiki.
+10. BEFORE MODIFYING CODE: Read [[Git Collab instructions|Git Collab]] in the Wiki.
