@@ -29,10 +29,4 @@
 8. If you want to be in debug mode, run `export FLASK_DEBUG=1`
 - IMPORTANT: DO NOT SET DEBUG MODE IF DEPLOYING PUBLICLY!! Debug mode allows for arbitrary code executions from the deployed site. Don't pull a log4j.
 9. Run `flask run` to deploy the app locally. Navigate to 127.0.0.1:5000 in a browser to view. Don't use localhost:5000 (see issue #10).
-10. Read Git Collab instructions below:
-
-## Git Collab instructions
-1. Never commit directly to the main branch. If you don't have a branch to work on, create one with
-`git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating"
-2. If you want to work on an existing branch, use `git checkout branch-name-here`
-3. Check (to be continued)
+10. BEFORE MODIFYING CODE: Read Git Collab instructions in the wiki.
