@@ -1,8 +1,7 @@
 Welcome to the bluefoot wiki!
 
-Check out the side bar for all Wiki pages.
-
-Quick Links:  
+Check out the side bar for all Wiki pages. Quick Links:
+ 
 Specs [[here|Specifications]]!
 
 Setup instructions [[here|Setup]].
