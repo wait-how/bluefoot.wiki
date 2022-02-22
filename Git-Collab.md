@@ -3,7 +3,7 @@
 2. Check your branch with `git branch`. It should be on 'main' from step 1. DO NOT MODIFY CODE HERE!!
 - Never work on or commit directly to the main branch. If you don't have a branch to work on, create one with
 `git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating".
-- Branches should generally represent feature. If the feature is finished, create another branch. For example, a branch "implement-spotify-integration" should only be used to add spotify-related features.
+- Branches should generally represent a feature. If the feature is finished, create another branch. For example, a branch "implement-spotify-integration" should only be used to add spotify-related features.
 - If you want to switch to an existing branch, use `git checkout branch-name-here`.
 2. Once you're on a separate branch, you can safely start working. Every time you reach a milestone, git add and commit.
 - Use `git log --oneline` to see your previous commits. Using `git reset commit-number-here` will revert your code to that commit. Using `git reset current~1` will take you back one commit. This is useful if you broke something in your code and don't want to spam undo.
