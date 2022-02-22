@@ -6,8 +6,8 @@
 `git checkout -b your-branch-name-here`. If you're creating a branch to solve an existing issue, name it "<issue #>-define-task". For example: "3-fix-dynamic-updating".
 - Branches should generally represent a feature. If the feature is finished, create another branch. For example, a branch "implement-spotify-integration" should only be used to add spotify-related features.
 - If you want to switch to an existing branch, use `git checkout branch-name-here`.
-2. Once you're on a separate branch, you can safely start working. Every time you reach a milestone, git add and commit.
+3. Once you're on a separate branch, you can safely start working. Every time you reach a milestone, git add and commit.
 - Use `git log --oneline` to see your previous commits. Using `git reset commit-number-here` will revert your code to that commit. Using `git reset current~1` will take you back one commit. This is useful if you broke something in your code and don't want to spam undo.
-3. When you're done, use `git push origin your-branch-name-here`, then go onto GitHub to submit the pull request. Don't approve the pull request unless you're absolutely sure it should be pushed to main:
+4. When you're done, use `git push origin your-branch-name-here`, then go onto GitHub to submit the pull request. Don't approve the pull request unless you're absolutely sure it should be pushed to main:
 - Main should always be deployable and have relatively clean/refactored code.
 - Generally, pull requests are reviewed by the group or a dedicated group member, then approved by the dedicated group member.
