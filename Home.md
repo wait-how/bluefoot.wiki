@@ -8,4 +8,6 @@ Setup instructions [[here|Setup]].
 
 Git collab instructions [[here|Git Collab]].
 
+Google Integration APIs Docs [[here|google]].
+
 ![render](https://github.com/PICOVERAVR/bluefoot/blob/main/case/Smart%20Desk.png)
