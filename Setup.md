@@ -16,11 +16,11 @@
 
 ## Flask + Venv Setup (Your Own Linux Machine)
 1. Pull bluefoot repo
-2. Navigate to main bluefoot directory. Run `python3 -m venv venv`
-- Note that the last argument can be changed to name your virtual environment (venv) something else
-- At this point, your main directory should include src/ and venv/ (or whatever you named the venv)
-3. This creates the necessary files for your Flask project's venv. Tell your terminal to use the venv with
-`. venv/bin/activate`
+2. Navigate to main bluefoot directory. Run `python3 -m venv <name of venv here>`
+- Note that the last argument will be the name of the newly created virtual environment directory.
+3. This creates the necessary files for your Flask project's venv. To activate the venv run the following command:
+- For Windows machines: `<name of venv here>\Scripts\activate.bat`
+- For Linux/macOS machines: `source <name of venv here>/bin/activate`
 4. Run `pip install flask`
 - The venv comes bundled with pip. The command above installs flask ONLY to the venv, not your system. You must activate the venv using step 5 before deploying your Flask projects
 5. Install turbo-flask: `pip install turbo-flask`
