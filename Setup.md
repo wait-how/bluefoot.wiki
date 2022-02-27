@@ -3,6 +3,7 @@
 2. Boot and connect to internet via Ethernet or Wi-Fi
   - Instructions for connecting to eduroam are [here](https://forums.raspberrypi.com/viewtopic.php?p=353961#p353961) (need to reboot for the config files to take effect)
   - Enumerate network interfaces: `pi@pi:~ $ iwconfig`
+    - 2/26/22: raspi stopped connecting to the internet, fix was to reset localization to "US" in raspi-config and add "GROUP=netdev" to `/etc/wpa_supplicant/wpa_supplicant.conf`
   - Test internet connection: `pi@pi:~ $ ping 8.8.8.8` (should get a response until you Ctl-C)
   - Get IP address: `pi@pi:~ $ ifconfig`, look at the paragraph starting with `eth0` for Ethernet and `wlan0` for Wi-Fi. The address should be the `inet` flag.
   - SSH into the Pi: `$ ssh pi@<IP address>`, enter password
