@@ -2,10 +2,13 @@
 1. Download Raspberry Pi OS (64-bit version is a bit faster but not required?), write to SD card
 2. Boot and connect to internet via Ethernet or Wi-Fi
   - Instructions for connecting to eduroam are [here](https://forums.raspberrypi.com/viewtopic.php?p=353961#p353961) (need to reboot for the config files to take effect)
+    - Ignore anything having to do with `/etc/network/interfaces`, as the documentation for editing this file is outdated. If you already did this, try following [these](https://gist.github.com/basperheim/d419491bc7a6889d99fb5cb72d58d0b6) instructions.
+    - Do not listen to the GUI widget for connecting to the internet. It will lie to you.
   - Enumerate network interfaces: `pi@pi:~ $ iwconfig`
-    - 2/26/22: raspi stopped connecting to the internet, fix was to reset localization to "US" in raspi-config and add "GROUP=netdev" to `/etc/wpa_supplicant/wpa_supplicant.conf`
+    - If this is not working and you didn't shut down the Pi before pulling the power, it's possible `/var/run/wpa_supplicant GROUP=netdev/wlan0` may be corrupted. Try deleting this file and rebooting. Running `sudo cat *.log | grep "wpa_"` in the `/dev/log/` directory will indicate if this is an issue or not.
+    - If that doesn't work, try running `sudo dhcpcd`. If this works run `sudo systemctl enable dhcpcd.service` to run this command every boot.
   - Test internet connection: `pi@pi:~ $ ping 8.8.8.8` (should get a response until you Ctl-C)
-  - Get IP address: `pi@pi:~ $ ifconfig`, look at the paragraph starting with `eth0` for Ethernet and `wlan0` for Wi-Fi. The address should be the `inet` flag.
+  - Get IP address: `pi@pi:~ $ ifconfig`, look at the paragraph starting with `eth0` for Ethernet and `wlan0` for Wi-Fi. The IP address should be the `inet` flag.
   - SSH into the Pi: `$ ssh pi@<IP address>`, enter password
 3. Run all updates: `pi@pi:~ $ sudo apt-get update && sudo apt-get upgrade` (this may take a while)
 4. Pull bluefoot GitHub repository: `pi@pi:~ $ git clone https://github.com/PICOVERAVR/bluefoot`
